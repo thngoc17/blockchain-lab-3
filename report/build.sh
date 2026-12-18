@@ -14,7 +14,7 @@ cat > r.html <<H
 <tr><td>2</td><td>Token Vendor</td><td>challenge-token-vendor</td><td>Vendor 0xf2ab20efb9f79ad409149ef09d9985b7f9f81dc6</td><td><a href="https://tokenvendor-ecru.vercel.app">tokenvendor-ecru.vercel.app</a></td></tr>
 <tr><td>3</td><td>Dice Game</td><td>challenge-dice-game</td><td>RiggedRoll 0x58924cda4a2c1b83802de5f8506303d8066fdbdf</td><td><a href="https://dicegame-five-phi.vercel.app">dicegame-five-phi.vercel.app</a></td></tr>
 <tr><td>4</td><td>Build a DEX</td><td>challenge-dex</td><td>DEX 0x16cbbb62e5556ebce76b2202edcbfe9f976c75ac</td><td><a href="https://dex-eight-henna.vercel.app">dex-eight-henna.vercel.app</a></td></tr>
-<tr><td>5</td><td>Oracles</td><td>challenge-oracles</td><td>OptimisticOracle 0x978f1b2c9e8d1abebffc8f59cbbdf6f8af7f28bc</td><td><a href="https://oracles-iota.vercel.app">oracles-iota.vercel.app</a></td></tr></table>
+<tr><td>5</td><td>Oracles</td><td>challenge-oracles</td><td>WhitelistOracle 0x84118053f3bfe6e5c6810388d036d4dd1218799f<br>StakingOracle 0xea92b1855613e72add04da6a721d8e3b7014ceea<br>OptimisticOracle 0x978f1b2c9e8d1abebffc8f59cbbdf6f8af7f28bc</td><td><a href="https://oracles-iota.vercel.app">oracles-iota.vercel.app</a></td></tr></table>
 <h3>Screenshot submission (tất cả ACCEPTED)</h3><img src="image.png"></body></html>
 H
 google-chrome --headless --no-sandbox --disable-gpu --no-pdf-header-footer --print-to-pdf="$ID.pdf" r.html 2>&1 | tail -1
