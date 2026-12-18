@@ -11,3 +11,4 @@ cache/
 **/deployments/localhost/
 *_flat.sol
 .DS_Store
+report/r.html
