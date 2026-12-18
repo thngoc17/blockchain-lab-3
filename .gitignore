@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env*
+!.env.example
+.vercel/
+.challenge-ai/
+.next/
+artifacts/
+cache/
+**/deployments/default/
+**/deployments/localhost/
+*_flat.sol
+.DS_Store
